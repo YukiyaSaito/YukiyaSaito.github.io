@@ -15,7 +15,7 @@ description: Curriculum vitae and background summary.
 </section>
 
 <section class="download-card">
-	<h1>Full CV</h1>
+	<h2>Full CV</h2>
 	<p>
 		Download the current PDF version of my curriculum vitae.
 	</p>
@@ -25,11 +25,12 @@ description: Curriculum vitae and background summary.
 </section>
 
 
-<section class="section-list" style="margin-top: 1.5rem;">
+<section class="section-list">
 	<div class="section-card">
 		<h2>Current role</h2>
 		<p>NP3M Fellow based at Michigan State University / FRIB with collaborating appointments at the University of Notre Dame and the University of Tennessee Knoxville.</p>
-		<p>Current project: development and application of statistical methods for r-process studies and DFT-based nuclear data.</p>
+		<p>I develop statistical methods for r-process studies and for nuclear data based on density functional theory.</p>
+		<p>I’m also developing a <a href="{{ '/' | relative_url }}#jax-pnfam">JAX implementation of pnFAM</a> that uses automatic differentiation and targets GPU execution and support for the Fayans energy density functional.</p>
 		<p>Working with Rebecca Surman, Witold Nazarewicz, and Andrew W. Steiner.</p>
 	</div>
 

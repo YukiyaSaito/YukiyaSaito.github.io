@@ -1,0 +1,7 @@
+title: Emulator-enabled calibration and uncertainty quantification of β-decay calculations within the energy density functional theory
+authors: Yukiya Saito, Ante Ravlić, Witold Nazarewicz
+date: "2026-11-23"
+arxiv: "2611.31141"
+url: https://arxiv.org/abs/2611.31141
+code_url: https://github.com/YukiyaSaito/pnfam-emulator-calibration
+summary: We built fast emulators for nuclear β-decay calculations, identified the measurements most useful for calibrating the models, and used Bayesian inference to predict how quickly neutron-rich nuclei decay.

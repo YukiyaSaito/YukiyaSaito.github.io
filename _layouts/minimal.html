@@ -1,32 +1,43 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: 'en' }}">
   <head>
-    {% include head.html %}
+    {% include metadata.html %}
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/portfolio-mark.svg' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
   </head>
   <body class="minimal-site">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-shell">
       <nav class="site-nav" aria-label="Primary navigation">
-        <a class="site-brand" href="{{ '/' | relative_url }}">
+        <a class="site-brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
+          <img src="{{ '/assets/img/portfolio-mark.svg' | relative_url }}" alt="" width="30" height="30">
           {{ site.first_name }} {{ site.last_name }}
         </a>
-
         <div class="site-nav-links">
-          {%- assign nav_pages = site.pages | where: 'nav', true | sort: 'nav_order' -%}
-          {%- for nav_page in nav_pages -%}
-            <a class="site-nav-link{% if page.url == nav_page.url %} is-active{% endif %}" href="{{ nav_page.url | relative_url }}">
-              {{ nav_page.title }}
-            </a>
-          {%- endfor -%}
+          <a href="{{ '/' | relative_url }}#research">Research</a>
+          <a href="{{ '/' | relative_url }}#selected-work">Selected work</a>
+          {% assign nav_pages = site.pages | where: 'nav', true | sort: 'nav_order' %}
+          {% for nav_page in nav_pages %}
+            {% unless nav_page.url == '/' %}
+              <a href="{{ nav_page.url | relative_url }}"{% if page.url == nav_page.url %} aria-current="page"{% endif %}>{{ nav_page.title }}</a>
+            {% endunless %}
+          {% endfor %}
         </div>
       </nav>
     </header>
 
-    <main class="site-shell site-main">
+    <main class="site-shell site-main{% if page.url != '/' %} site-main--inner{% endif %}" id="main-content" tabindex="-1">
       {{ content }}
     </main>
 
     <footer class="site-shell site-footer">
-      <p>{{ site.footer_text_plain | default: site.description }}</p>
+      <p>{{ site.first_name }} {{ site.last_name }} <span>·</span> <span>Nuclear physics, astrophysics &amp; scientific computing</span></p>
+      <div class="footer-links">
+        <a href="mailto:{{ site.email }}">Email</a>
+        <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+        <a href="https://www.linkedin.com/in/yukiya-saito/">LinkedIn</a>
+      </div>
     </footer>
   </body>
 </html>

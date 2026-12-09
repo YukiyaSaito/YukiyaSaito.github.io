@@ -6,31 +6,22 @@ description: Selected and complete publication list.
 nav: true
 nav_order: 2
 ---
+{% assign preprint = site.data.featured_preprint %}
+
 <section class="page-intro">
-	<h1 class="page-heading">Publications</h1>
-	<p>
-		My publication record spans theory-driven nuclear astrophysics, uncertainty-aware computation, and experimental collaborations in decay spectroscopy and instrumentation. The list below is organized using the theory and experiment categories from my current bibliography.
-	</p>
+  <h1 class="page-heading">Publications</h1>
+  <p>Papers on nuclear astrophysics, machine learning and uncertainty quantification, and experimental nuclear physics.</p>
 </section>
 
-<section class="section-list">
-	<div class="section-card">
-		<h2>Research areas</h2>
-		<ul>
-			<li>r-process nucleosynthesis, β-decay and fission</li>
-			<li>Machine learning and surrogate models for nuclear astrophysics</li>
-			<li>Uncertainty quantification through Bayesian statistics</li>
-			<li>Experimental nuclear structure and decay spectroscopy collaborations</li>
-		</ul>
-	</div>
-
-	<div class="section-card">
-		<h2>Publication guide</h2>
-		<p>
-			The first section collects papers tagged as theory in my bibliography, covering r-process studies, beta decay, emulation, and uncertainty quantification. The second section collects papers tagged as experiment, including decay spectroscopy, detector development, and broader collaborations.
-		</p>
-		<p><a href="{{ '/assets/pdf/Yukiya_Saito_CV_2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">See the full publication list in the CV PDF</a></p>
-	</div>
+<section class="section-card" id="preprints">
+  <h2>Preprints</h2>
+  <ul class="timeline-list">
+    <li>
+      <span class="timeline-title">{{ preprint.title }}</span>
+      <span class="timeline-meta">{{ preprint.authors }} · <time datetime="{{ preprint.date | date: '%Y-%m-%d' }}">{{ preprint.date | date: '%B %-d, %Y' }}</time></span>
+      <p><a href="{{ preprint.url }}">arXiv:{{ preprint.arxiv }}</a></p>
+    </li>
+  </ul>
 </section>
 
 <section class="section-card">
