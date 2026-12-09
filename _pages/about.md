@@ -83,6 +83,13 @@ description: Yukiya Saito is a computational scientist and nuclear physicist who
     <h2 id="selected-title">Selected work</h2>
     <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications</a>
   </div>
+  <article class="work-row" id="genesis-rprocess-heating">
+    <p class="work-category">Current project <span>Genesis Mission</span></p>
+    <div>
+      <h3>LLM-assisted modeling of r-process heating</h3>
+      <p>As part of the U.S. Department of Energy’s Genesis Mission, I’m using large language models to help develop reduced-order models of nuclear heating. The goal is to approximate heating rates from detailed reaction networks at a cost practical for hydrodynamic simulations of binary neutron star mergers.</p>
+    </div>
+  </article>
   <article class="work-row" id="jax-pnfam">
     <p class="work-category">Current project <span>In progress</span></p>
     <div>
