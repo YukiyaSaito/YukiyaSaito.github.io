@@ -14,7 +14,7 @@ description: Yukiya Saito is a computational scientist and nuclear physicist who
     <p class="eyebrow"><a href="https://np3m.org/fellows/Saito.html">NP3M Fellow</a> · FRIB, Notre Dame &amp; UT Knoxville</p>
     <h1 id="home-title">Yukiya Saito</h1>
     <p class="hero-role">Scientific ML &amp; AI&nbsp;· High-performance computing&nbsp;· Nuclear physics</p>
-    <p class="hero-description">I develop computational models of nuclear structure and β-decay and build simulations of how heavy elements form. I write scientific software for high-performance computing and train machine learning models to accelerate expensive calculations. I use Bayesian inference to calibrate models and trace how uncertainty in nuclear inputs affects predictions.</p>
+    <p class="hero-description">I develop computational models of nuclear structure and β-decay and build simulations of how heavy elements form. I write scientific software for high-performance computing and develop machine learning methods to accelerate expensive calculations. I use Bayesian inference to calibrate models and trace how uncertainty in nuclear inputs affects predictions.</p>
     <div class="hero-actions">
       <a class="button-link" href="#selected-work">Selected work</a>
       <a class="button-link is-secondary" href="{{ '/assets/pdf/Yukiya_Saito_CV_2026.pdf' | relative_url }}">CV PDF</a>
